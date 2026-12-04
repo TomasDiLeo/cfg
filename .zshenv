@@ -1,6 +1,7 @@
 typeset -U path PATH
 
 [ -r "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+[ -r "$HOME/.deno/env" ] && . "$HOME/.deno/env"
 
 path=(
   $HOME/.local/bin
