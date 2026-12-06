@@ -2,6 +2,7 @@
 
 alias cls="clear"
 alias clsls="clear; ls"
+alias clsll="clear; lsd --tree -depth 1"
 alias ..="cd .."
 alias ls="lsd"
 alias ll="lsd --tree --depth 1"
